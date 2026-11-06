@@ -1,3 +1,6 @@
+-- Структура базы для первой лабораторной. Запускать в пустой схеме.
+BEGIN;
+
 CREATE TABLE categories (
     category_id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     name VARCHAR(100) NOT NULL UNIQUE
@@ -35,12 +38,11 @@ CREATE TABLE storage_locations (
     CHECK (length(trim(code)) > 0)
 );
 
+-- Каждый экземпляр товара имеет свой серийный номер.
 CREATE TABLE stock (
     product_id INTEGER NOT NULL,
     location_id INTEGER NOT NULL,
-    quantity INTEGER NOT NULL CHECK (quantity >= 0),
-
-    PRIMARY KEY (product_id, location_id),
+    serial_number INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
 
     FOREIGN KEY (product_id)
         REFERENCES products(product_id)
@@ -51,100 +53,18 @@ CREATE TABLE stock (
         ON DELETE RESTRICT
 );
 
+-- У одного экземпляра может быть несколько проблем.
+CREATE TABLE stock_problems (
+    problem_id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    serial_number INTEGER NOT NULL,
+    problem_text TEXT NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
 
-alter table stock
-drop constraint stock_pkey;
+    FOREIGN KEY (serial_number)
+        REFERENCES stock(serial_number)
+        ON DELETE RESTRICT,
 
-alter table stock 
-drop column quantity;
+    CHECK (length(trim(problem_text)) > 0)
+);
 
-alter table stock
-add column serial_number integer
-generated always as identity primary key
-
-create table stock_problems ( 
-    problem_id integer generated always as identity primary key,
-    instance_id integer not null,
-    problem_text text not null,
-    created_at timestamp not null default(current_timestamp),
-    
-    foreign key (instance_id)
-    	references stock(instance_id)
-    	on delete restrict
- )
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
--- добавить столбец
-alter table products
-add column weight numeric(10, 2)
--- удалить
-alter table products
-drop column weight
--- изменить тип
-alter table products 
-alter column weight type integer
--- добавить ограничение к столбцу с названием 
-alter table products
-add constraint chk_prdkst_weight
-check (weight >= 0)
--- обязательно не нулл
-alter table products
-alter column weight set not null
--- убираем ограничение
-alter table products
-alter column weight drop not null
--- переименовать
-alter table products
-rename column weight to product_weight
--- добавить уникальность
-alter table products
-add conconstraint uq_warehouses_name
-unique (name)
--- убрать ограничение по имени
-alter table products
-drop cconstraint uq_warehouses_name
---
-alter table products
-add column min_quality integer not null default 0
-check (min_quality >= 0)
--- меняем данные в столбце 
-UPDATE stock
-SET quantity = 15
-WHERE product_id = 1 AND location_id = 1;
--- первичный ключ
-ALTER TABLE warehouse_lab.stock
-ADD COLUMN instance_id INTEGER
-GENERATED ALWAYS AS IDENTITY PRIMARY KEY;
-
--- Необязательная заметка об экземпляре
-ALTER TABLE warehouse_lab.stock
-ADD COLUMN comment TEXT;
-UPDATE products
-SET supplier_id = 1
-WHERE product_id = 1;
--- Удалить конкретную запись остатков
-DELETE FROM stock
-WHERE product_id = 1 AND location_id = 1;
--- добавить строку 
-insert into categories (name)
-values ('Электроника')
--- удалить строку
-delete from products
-where category_id = 3
+COMMIT;

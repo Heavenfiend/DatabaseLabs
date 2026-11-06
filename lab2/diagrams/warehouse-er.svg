@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1760" viewBox="0 0 2600 1760">
+<rect width="100%" height="100%" fill="#f4f7fb"/>
+<text x="80" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">Система управления складом</text>
+<text x="82" y="115" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">ER-диаграмма • PostgreSQL / warehouse_lab • актуальная структура ЛР № 2</text>
+<polyline points="740,347 970,347" fill="none" stroke="#526d8d" stroke-width="4"/>
+<polyline points="756,359 756,335" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="766,359 766,335" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="945,347 970,361" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="945,347 970,347" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="945,347 970,333" fill="none" stroke="#526d8d" stroke-width="3"/>
+<circle cx="926" cy="347" r="9" fill="#f4f7fb" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1300,580 1300,800" fill="none" stroke="#526d8d" stroke-width="4"/>
+<polyline points="1288,596 1312,596" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1288,606 1312,606" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1300,775 1286,800" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1300,775 1300,800" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1300,775 1314,800" fill="none" stroke="#526d8d" stroke-width="3"/>
+<circle cx="1300" cy="756" r="9" fill="#f4f7fb" stroke="#526d8d" stroke-width="3"/>
+<polyline points="2190,534 2190,800" fill="none" stroke="#526d8d" stroke-width="4"/>
+<polyline points="2178,550 2202,550" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="2178,560 2202,560" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="2190,775 2176,800" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="2190,775 2190,800" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="2190,775 2204,800" fill="none" stroke="#526d8d" stroke-width="3"/>
+<circle cx="2190" cy="756" r="9" fill="#f4f7fb" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1860,940 1630,940" fill="none" stroke="#526d8d" stroke-width="4"/>
+<polyline points="1844,928 1844,952" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1834,928 1834,952" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1655,940 1630,926" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1655,940 1630,940" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="1655,940 1630,954" fill="none" stroke="#526d8d" stroke-width="3"/>
+<circle cx="1674" cy="940" r="9" fill="#f4f7fb" stroke="#526d8d" stroke-width="3"/>
+<polyline points="970,940 740,940" fill="none" stroke="#526d8d" stroke-width="4"/>
+<polyline points="954,928 954,952" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="944,928 944,952" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="765,940 740,926" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="765,940 740,940" fill="none" stroke="#526d8d" stroke-width="3"/>
+<polyline points="765,940 740,954" fill="none" stroke="#526d8d" stroke-width="3"/>
+<circle cx="784" cy="940" r="9" fill="#f4f7fb" stroke="#526d8d" stroke-width="3"/>
+<rect x="791" y="296" width="74" height="39" rx="5" fill="#f4f7fb" stroke="#f4f7fb" stroke-width="2"/>
+<text x="801" y="300" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#345471">1 : N</text>
+<rect x="1315" y="676" width="74" height="39" rx="5" fill="#f4f7fb" stroke="#f4f7fb" stroke-width="2"/>
+<text x="1325" y="680" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#345471">1 : N</text>
+<rect x="2205" y="651" width="74" height="39" rx="5" fill="#f4f7fb" stroke="#f4f7fb" stroke-width="2"/>
+<text x="2215" y="655" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#345471">1 : N</text>
+<rect x="1680" y="889" width="74" height="39" rx="5" fill="#f4f7fb" stroke="#f4f7fb" stroke-width="2"/>
+<text x="1690" y="893" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#345471">1 : N</text>
+<rect x="790" y="889" width="74" height="39" rx="5" fill="#f4f7fb" stroke="#f4f7fb" stroke-width="2"/>
+<text x="800" y="893" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#345471">1 : N</text>
+<rect x="85" y="252" width="660" height="244" rx="16" fill="#e3eaf2" stroke="#e3eaf2" stroke-width="2"/>
+<rect x="80" y="244" width="660" height="244" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="2"/>
+<rect x="80" y="244" width="660" height="94" rx="16" fill="#173957" stroke="#173957" stroke-width="2"/>
+<rect x="80" y="314" width="660" height="24" rx="0" fill="#173957" stroke="#173957" stroke-width="2"/>
+<text x="104" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">categories</text>
+<text x="104" y="299" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#d1e3f4">Категории товаров</text>
+<text x="102" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Ключ</text>
+<text x="196" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Поле</text>
+<text x="511" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Тип</text>
+<rect x="90" y="380" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="102" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">PK</text>
+<text x="196" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">category_id</text>
+<text x="511" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<text x="102" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">UQ</text>
+<text x="196" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">name</text>
+<text x="511" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">varchar(100)</text>
+<rect x="975" y="252" width="660" height="336" rx="16" fill="#e3eaf2" stroke="#e3eaf2" stroke-width="2"/>
+<rect x="970" y="244" width="660" height="336" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="2"/>
+<rect x="970" y="244" width="660" height="94" rx="16" fill="#173957" stroke="#173957" stroke-width="2"/>
+<rect x="970" y="314" width="660" height="24" rx="0" fill="#173957" stroke="#173957" stroke-width="2"/>
+<text x="994" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">products</text>
+<text x="994" y="299" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#d1e3f4">Виды товаров</text>
+<text x="992" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Ключ</text>
+<text x="1086" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Поле</text>
+<text x="1401" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Тип</text>
+<rect x="980" y="380" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="992" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">PK</text>
+<text x="1086" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">product_id</text>
+<text x="1401" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<text x="992" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80"></text>
+<text x="1086" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">name</text>
+<text x="1401" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">varchar(100)</text>
+<rect x="980" y="472" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="992" y="474" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">UQ</text>
+<text x="1086" y="474" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">article</text>
+<text x="1401" y="474" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">varchar(50)</text>
+<text x="992" y="520" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">FK</text>
+<text x="1086" y="520" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">category_id</text>
+<text x="1401" y="520" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<rect x="1865" y="252" width="660" height="290" rx="16" fill="#e3eaf2" stroke="#e3eaf2" stroke-width="2"/>
+<rect x="1860" y="244" width="660" height="290" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="2"/>
+<rect x="1860" y="244" width="660" height="94" rx="16" fill="#173957" stroke="#173957" stroke-width="2"/>
+<rect x="1860" y="314" width="660" height="24" rx="0" fill="#173957" stroke="#173957" stroke-width="2"/>
+<text x="1884" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">warehouses</text>
+<text x="1884" y="299" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#d1e3f4">Склады</text>
+<text x="1882" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Ключ</text>
+<text x="1976" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Поле</text>
+<text x="2291" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Тип</text>
+<rect x="1870" y="380" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="1882" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">PK</text>
+<text x="1976" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">warehouse_id</text>
+<text x="2291" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<text x="1882" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80"></text>
+<text x="1976" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">name</text>
+<text x="2291" y="428" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">varchar(100)</text>
+<rect x="1870" y="472" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="1882" y="474" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80"></text>
+<text x="1976" y="474" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">address</text>
+<text x="2291" y="474" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">varchar(200)</text>
+<rect x="85" y="808" width="660" height="428" rx="16" fill="#e3eaf2" stroke="#e3eaf2" stroke-width="2"/>
+<rect x="80" y="800" width="660" height="428" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="2"/>
+<rect x="80" y="800" width="660" height="94" rx="16" fill="#173957" stroke="#173957" stroke-width="2"/>
+<rect x="80" y="870" width="660" height="24" rx="0" fill="#173957" stroke="#173957" stroke-width="2"/>
+<text x="104" y="812" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">stock_problems</text>
+<text x="104" y="855" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#d1e3f4">Проблемы конкретных экземпляров</text>
+<text x="102" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Ключ</text>
+<text x="196" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Поле</text>
+<text x="511" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Тип</text>
+<rect x="90" y="936" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="102" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">PK</text>
+<text x="196" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">problem_id</text>
+<text x="511" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<text x="102" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">FK</text>
+<text x="196" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">serial_number</text>
+<text x="511" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<rect x="90" y="1028" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="102" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80"></text>
+<text x="196" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">problem_text</text>
+<text x="511" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">text</text>
+<text x="102" y="1076" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80"></text>
+<text x="196" y="1076" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">created_at</text>
+<text x="511" y="1076" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">timestamp</text>
+<rect x="90" y="1120" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="102" y="1122" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80"></text>
+<text x="196" y="1122" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">status</text>
+<text x="511" y="1122" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">varchar(20)</text>
+<text x="102" y="1168" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">NULL</text>
+<text x="196" y="1168" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">resolved_at</text>
+<text x="511" y="1168" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">timestamp</text>
+<rect x="975" y="808" width="660" height="290" rx="16" fill="#e3eaf2" stroke="#e3eaf2" stroke-width="2"/>
+<rect x="970" y="800" width="660" height="290" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="2"/>
+<rect x="970" y="800" width="660" height="94" rx="16" fill="#173957" stroke="#173957" stroke-width="2"/>
+<rect x="970" y="870" width="660" height="24" rx="0" fill="#173957" stroke="#173957" stroke-width="2"/>
+<text x="994" y="812" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">stock</text>
+<text x="994" y="855" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#d1e3f4">Отдельные экземпляры товаров</text>
+<text x="992" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Ключ</text>
+<text x="1086" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Поле</text>
+<text x="1401" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Тип</text>
+<rect x="980" y="936" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="992" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">PK</text>
+<text x="1086" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">serial_number</text>
+<text x="1401" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<text x="992" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">FK</text>
+<text x="1086" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">product_id</text>
+<text x="1401" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<rect x="980" y="1028" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="992" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">FK</text>
+<text x="1086" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">location_id</text>
+<text x="1401" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<rect x="1865" y="808" width="660" height="290" rx="16" fill="#e3eaf2" stroke="#e3eaf2" stroke-width="2"/>
+<rect x="1860" y="800" width="660" height="290" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="2"/>
+<rect x="1860" y="800" width="660" height="94" rx="16" fill="#173957" stroke="#173957" stroke-width="2"/>
+<rect x="1860" y="870" width="660" height="24" rx="0" fill="#173957" stroke="#173957" stroke-width="2"/>
+<text x="1884" y="812" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">storage_locations</text>
+<text x="1884" y="855" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#d1e3f4">Ячейки хранения</text>
+<text x="1882" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Ключ</text>
+<text x="1976" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Поле</text>
+<text x="2291" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" dominant-baseline="text-before-edge" fill="#5e7188">Тип</text>
+<rect x="1870" y="936" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="1882" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">PK</text>
+<text x="1976" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">location_id</text>
+<text x="2291" y="938" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<text x="1882" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">FK</text>
+<text x="1976" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">warehouse_id</text>
+<text x="2291" y="984" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">integer</text>
+<rect x="1870" y="1028" width="640" height="42" rx="4" fill="#f2f6fa" stroke="#f2f6fa" stroke-width="2"/>
+<text x="1882" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" dominant-baseline="text-before-edge" fill="#096c80">UQ*</text>
+<text x="1976" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">code</text>
+<text x="2291" y="1030" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" dominant-baseline="text-before-edge" fill="#52657b">varchar(30)</text>
+<rect x="970" y="1170" width="1550" height="156" rx="16" fill="#e5f2f7" stroke="#bbd9e5" stroke-width="2"/>
+<text x="998" y="1188" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" dominant-baseline="text-before-edge" fill="#135368">M : N — виды товаров ↔ ячейки хранения</text>
+<text x="998" y="1238" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#274f60">Связь реализована через stock: один вид товара — в разных ячейках;</text>
+<text x="998" y="1276" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#274f60">в одной ячейке — экземпляры разных видов товаров.</text>
+<rect x="80" y="1390" width="2440" height="300" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="2"/>
+<text x="108" y="1412" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" dominant-baseline="text-before-edge" fill="#172a43">Как читать схему</text>
+<text x="108" y="1460" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">1 : N = «один ко многим». Две черты — ровно 1; кружок с «лапкой» — от 0 до N.</text>
+<text x="108" y="1503" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">Каждая дочерняя запись имеет ровно одного родителя; у родителя может не быть дочерних записей.</text>
+<text x="108" y="1546" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">PK — первичный ключ (identity). FK — внешний ключ. UQ — уникальность.</text>
+<text x="108" y="1589" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">UQ*: UNIQUE (warehouse_id, code). Все поля NOT NULL, кроме resolved_at. Все FK: ON DELETE RESTRICT.</text>
+<text x="108" y="1632" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" dominant-baseline="text-before-edge" fill="#172a43">CHECK: непустые address / code / problem_text; допустимые статусы; согласованность status и resolved_at.</text>
+<text x="82" y="1710" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" dominant-baseline="text-before-edge" fill="#63768d">Структура проверена по действующей базе • 05.11.2026</text>
+</svg>

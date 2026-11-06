@@ -1,3 +1,6 @@
+-- Начальные данные. Запускать один раз после создания таблиц.
+BEGIN;
+
 INSERT INTO categories (name)
 VALUES
     ('Инструменты'),
@@ -23,12 +26,15 @@ VALUES
     (2, 'A-01'),
     (2, 'B-01');
 
-INSERT INTO stock (product_id, location_id, quantity)
+-- Начальные экземпляры товаров.
+INSERT INTO stock (product_id, location_id)
 VALUES
-    (1, 1, 10),
-    (2, 1, 25),
-    (3, 2, 500),
-    (4, 2, 300),
-    (1, 3, 5),
-    (3, 4, 200),
-    (2, 4, 0);
+    (1, 1),
+    (2, 1),
+    (3, 2),
+    (4, 2),
+    (1, 3),
+    (3, 4),
+    (2, 4);
+
+COMMIT;
