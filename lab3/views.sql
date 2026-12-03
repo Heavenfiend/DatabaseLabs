@@ -20,12 +20,13 @@ join warehouses as w on w.warehouse_id = l.warehouse_id;
 
 -- 2.2. Развиваем месячную статистику из ЛР № 2.
 -- Месяц берём по дате регистрации проблемы.
+-- Дата устранения есть только у закрытых проблем. Агрегаты пропускают null.
 create or replace view v_monthly_problem_stats as
 select
     date_trunc('month', created_at)::date as month,
     count(*) as problem_count,
-    count(*) filter (where status = 'resolved') as resolved_count,
-    avg(resolved_at - created_at) filter (where status = 'resolved') as avg_resolution_time
+    count(resolved_at) as resolved_count,
+    avg(resolved_at - created_at) as avg_resolution_time
 from stock_problems
 group by date_trunc('month', created_at)::date;
 

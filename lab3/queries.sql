@@ -24,14 +24,16 @@ select
     problem_text,
     created_at,
     status,
-    row_number() over instance_history as problem_number,
-    lag(created_at) over instance_history as previous_created_at,
-    created_at - lag(created_at) over instance_history as time_since_previous
+    row_number() over (
+        partition by serial_number order by created_at, problem_id
+    ) as problem_number,
+    lag(created_at) over (
+        partition by serial_number order by created_at, problem_id
+    ) as previous_created_at,
+    created_at - lag(created_at) over (
+        partition by serial_number order by created_at, problem_id
+    ) as time_since_previous
 from stock_problems
-window instance_history as (
-    partition by serial_number
-    order by created_at, problem_id
-)
 order by serial_number, created_at, problem_id;
 
 -- 1.3. Какую долю времени решения по виду товара заняла каждая проблема?

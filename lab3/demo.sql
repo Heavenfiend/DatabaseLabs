@@ -9,68 +9,39 @@ from v_monthly_problem_stats
 where resolved_count > 0
 order by month;
 
--- Выполняй демонстрацию целиком. В конце откатываем изменения и снимок отчёта.
+-- Нужна хотя бы одна открытая проблема. Все изменения откатываются в конце.
 begin;
 
--- Берём одну открытую проблему из данных ЛР № 2.
-create temporary table lab3_demo_problem on commit drop as
-select problem_id, date_trunc('month', created_at)::date as month
-from stock_problems
-where status = 'open'
-order by problem_id
-limit 1;
+-- 2.1. Смотрим описание первой открытой проблемы в журнале.
+select problem_id, problem_text
+from v_stock_problem_details
+where problem_id = (select min(problem_id) from stock_problems where status = 'open');
 
-do $$
-begin
-    if not exists (select 1 from lab3_demo_problem) then
-        raise exception 'Для демонстрации нужна хотя бы одна открытая проблема';
-    end if;
-end;
-$$;
-
--- 2.1. Журнал показывает состояние перед обновлением.
-select 'до обновления' as stage, d.problem_id, d.status
-from v_stock_problem_details as d
-join lab3_demo_problem as x using (problem_id);
-
--- Меняем исходную таблицу. Обычное представление сразу покажет новый статус.
+-- Меняем описание в таблице и снова читаем журнал.
 update stock_problems
-set status = 'in_progress'
-where problem_id = (select problem_id from lab3_demo_problem);
+set problem_text = problem_text || ' (нужен осмотр)'
+where problem_id = (select min(problem_id) from stock_problems where status = 'open');
 
-select 'после обновления таблицы' as stage, d.problem_id, d.status
-from v_stock_problem_details as d
-join lab3_demo_problem as x using (problem_id);
+select problem_id, problem_text
+from v_stock_problem_details
+where problem_id = (select min(problem_id) from stock_problems where status = 'open');
 
--- 2.3. Уточняем описание через представление и проверяем исходную таблицу.
+-- 2.3. Меняем описание через представление и читаем исходную таблицу.
+-- Запрещённое обновление запускается отдельно (см. README).
 update v_active_stock_problems
 set problem_text = problem_text || ' (проверено)'
-where problem_id = (select problem_id from lab3_demo_problem);
+where problem_id = (select min(problem_id) from stock_problems where status = 'open');
 
-select sp.problem_id, sp.problem_text
-from stock_problems as sp
-join lab3_demo_problem as x using (problem_id);
-
--- Эта запись удовлетворяла бы CHECK таблицы, но исчезла бы из списка активных.
--- Перехватываем только отказ WITH CHECK OPTION, чтобы продолжить демонстрацию.
-do $$
-begin
-    update v_active_stock_problems
-    set status = 'resolved', resolved_at = created_at + interval '2 days'
-    where problem_id = (select problem_id from lab3_demo_problem);
-    raise exception 'Ожидался отказ WITH CHECK OPTION';
-exception
-    when with_check_option_violation then
-        raise notice 'WITH CHECK OPTION отклонил изменение: проблема ещё в работе';
-end;
-$$;
+select problem_id, problem_text
+from stock_problems
+where problem_id = (select min(problem_id) from stock_problems where status = 'open');
 
 -- 3–4. Сначала приводим снимок к текущим данным, затем закрываем проблему.
 refresh materialized view mv_monthly_problem_stats;
 
 update stock_problems
-set status = 'resolved', resolved_at = created_at + interval '2 days'
-where problem_id = (select problem_id from lab3_demo_problem);
+set status = 'resolved', resolved_at = greatest(localtimestamp, created_at)
+where problem_id = (select min(problem_id) from stock_problems where status = 'open');
 
 -- В обычном отчёте на одну устранённую проблему больше, чем в снимке.
 select
@@ -78,9 +49,9 @@ select
     v.month,
     v.resolved_count as current_resolved_count,
     mv.resolved_count as saved_resolved_count
-from lab3_demo_problem as x
-join v_monthly_problem_stats as v using (month)
-join mv_monthly_problem_stats as mv using (month);
+from v_monthly_problem_stats as v
+join mv_monthly_problem_stats as mv on mv.month = v.month
+order by v.month;
 
 refresh materialized view mv_monthly_problem_stats;
 
@@ -90,8 +61,8 @@ select
     v.month,
     v.resolved_count as current_resolved_count,
     mv.resolved_count as saved_resolved_count
-from lab3_demo_problem as x
-join v_monthly_problem_stats as v using (month)
-join mv_monthly_problem_stats as mv using (month);
+from v_monthly_problem_stats as v
+join mv_monthly_problem_stats as mv on mv.month = v.month
+order by v.month;
 
 rollback;
